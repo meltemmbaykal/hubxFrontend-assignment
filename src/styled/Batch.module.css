@@ -1,0 +1,17 @@
+.wrapper {
+  position: relative;
+  width: fit-content;
+}
+
+.main-image {
+  width: 350px;
+  height: auto;
+  display: block;
+}
+
+.falling-image {
+  position: absolute;
+  width: 120px;
+  height: auto;
+  pointer-events: none;
+}

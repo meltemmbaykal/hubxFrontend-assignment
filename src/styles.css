@@ -1,3 +1,9 @@
 body {
   display: block;
 }
+
+@media (max-width: 375px) {
+  .body {
+    width: 400px !important;
+  }
+}

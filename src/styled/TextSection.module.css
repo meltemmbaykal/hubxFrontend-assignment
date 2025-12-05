@@ -1,0 +1,80 @@
+.text-container {
+  max-width: 800px;
+
+  justify-content: center;
+  text-align: right;
+
+  font-family: 'SF Pro Display', sans-serif;
+}
+
+.title1 {
+  margin: 0;
+
+  font-size: 16px;
+  font-weight: 800;
+  line-height: 30px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+
+  color: #0381ff;
+}
+
+.title2 {
+  margin: 0;
+
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 40px;
+
+  color: #0b122a;
+}
+
+.description {
+  padding-bottom: 32px;
+
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 32px;
+  letter-spacing: 0.8px;
+
+  color: #0b172a;
+}
+
+.learn-button {
+  width: 135px;
+  height: 54px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-left: auto;
+
+  font-size: 20px;
+  font-weight: 400;
+  letter-spacing: 0.5px;
+
+  background-color: #fff;
+  border: 0.5px solid #00000029;
+  color: #0b122a;
+
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+@media (max-width: 375px) {
+  .text-container {
+    padding: 56px 24px 0;
+
+    text-align: center;
+
+    background-color: #fff;
+  }
+
+  .learn-button {
+    margin-top: 12px;
+    margin-left: 0;
+    margin-right: 0;
+    margin-inline: auto;
+  }
+}

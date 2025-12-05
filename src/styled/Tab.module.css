@@ -1,0 +1,47 @@
+.tab-container {
+  height: 124px;
+  width: 100%;
+  background-color: #fff;
+  display: flex;
+  border: 0.5px solid #00000014;
+  overflow-x: auto;
+  overflow-y: hidden;
+  white-space: nowrap;
+  top: 590px;
+  box-sizing: border-box;
+}
+
+.tab-button {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  background: transparent;
+  border: 0.5px solid #00000014;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.tab-button:hover {
+  border: 1px;
+  background-color: rgb(3 129 255 / 3%);
+}
+
+.tab-button:active {
+  border: 1px;
+  background-color: rgb(3 129 255 / 3%);
+}
+
+@media (max-width: 480px) {
+  .tab-container {
+    position: sticky;
+    bottom: 0;
+    width: 100%;
+    height: 90px;
+    background-color: #fff;
+    border-top: 1px solid #00000014;
+    display: flex;
+    justify-content: space-around;
+  }
+}

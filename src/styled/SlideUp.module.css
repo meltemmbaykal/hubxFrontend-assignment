@@ -1,0 +1,10 @@
+.image {
+  width: 350px;
+  height: auto;
+}
+
+@media (max-width: 375px) {
+  .image {
+    width: 100%;
+  }
+}

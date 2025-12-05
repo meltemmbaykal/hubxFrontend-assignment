@@ -1,0 +1,33 @@
+.left-bar {
+  position: absolute;
+  top: 30%;
+  left: 15%;
+
+  transform: translate(-50%, -50%);
+
+  width: 25px;
+  height: 200px;
+}
+
+.right-bar {
+  position: absolute;
+  top: 29.5%;
+  left: 26.5%;
+
+  transform: translate(-50%, -50%);
+
+  width: 25px;
+  height: 194px;
+}
+
+@media (max-width: 480px) {
+  .left-bar {
+    top: 98%;
+    left: 26%;
+  }
+
+  .right-bar {
+    top: 98%;
+    left: 90%;
+  }
+}

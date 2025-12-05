@@ -1,0 +1,55 @@
+.arrow-sign {
+  width: 18px;
+  height: 18px;
+  position: absolute;
+  top: 38%;
+  left: 13%;
+  transform: translate(-50%, -50%);
+}
+
+.pdf {
+  width: 85px;
+  height: 90px;
+  position: absolute;
+  top: 32%;
+  left: 14%;
+  transform: translateX(-50%) rotate(-5deg);
+}
+
+.jpg {
+  width: 80px;
+  height: 85px;
+  position: absolute;
+  top: 31%;
+  left: 18%;
+  transform: translate(-50%, -50%);
+}
+
+.txt {
+  width: 90px;
+  height: 95px;
+  position: absolute;
+  top: 32%;
+  left: 22%;
+  transform: translate(-50%, -50%);
+}
+
+@media (max-width: 480px) {
+  .arrow-sign {
+    top: 100%;
+    left: 20%;
+  }
+
+  .pdf {
+    top: 90%;
+    left: 25%;
+  }
+  .jpg {
+    top: 89%;
+    left: 47%;
+  }
+  .txt {
+    top: 90%;
+    left: 70%;
+  }
+}
